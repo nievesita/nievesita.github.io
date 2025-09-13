@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Magic Number Game</title>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>   <!-- Sweet Alert -->
+  <!-- Fuente del temporizador -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Título del juego -->
+  <header class="game-header">
+    <img src="img/title.png" alt="Squid Game Logo">
+  </header>
+
+  <!-- Contenedor del juego -->
+  <div class="game-container">
+    <h2>INSTRUCCIONES</h2>
+    <p>Adivina un número entero entre <strong>1 y 100.<br></strong> Tienes <strong>SOLO 10 INTENTOS </strong>y <strong>1
+        MINUTO</strong>.<br>Si no cumples el objetivo, <strong>SERÁS ELIMINADO</strong>.</p>
+
+    <!-- Entrada del número -->
+    <div class="input-group">
+      <input type="number" id="guessInput" min="1" max="100" step="1" placeholder="Ingresa un número...">
+      <button id="submitBtn"><strong>Probar</strong></button>
+    </div>
+
+    <!-- Temporizador -->
+    <div class="timer" id="timer">01:00</div>
+
+    <!-- feedback -->
+    <div class="feedback" id="feedback"></div>
+    <!-- Lista de intentos previos -->
+    <div class="attempts" id="attempts"></div>
+
+    <div class="remaining" id="remaining"></div>
+
+    <!-- Botón para reiniciar el juego -->
+    <button id="restartBtn"><strong>Jugar de nuevo</strong></button>
+  </div>
+
+  <script src="javascript/script.js"></script>
+</body>
+
+</html>

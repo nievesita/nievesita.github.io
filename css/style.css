@@ -1,0 +1,152 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;   /* Header arriba, juego debajo */
+  justify-content: center;
+  align-items: center;
+  /* Imagen de fondo */
+  background: url('/img/background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  text-align: center;
+}
+
+.game-header {
+  margin-bottom: 20px; /* Espacio entre título y contenedor */
+}
+
+.game-header img {
+  max-width: 1200px;
+  width: 80%;
+  height: auto;
+  filter: drop-shadow(0 0 10px #ff007f);
+}
+
+h2 {
+  font-size: 25px;
+  font-weight: bolder;
+}
+
+p {
+  font-size: 18px;
+  line-height: 24px;
+}
+
+/* Contenedor del juego*/
+.game-container {
+  background: rgba(20, 20, 20, 0.945);
+  padding: 30px;
+  border-radius: 20px;
+  width: 80%;
+  max-width: 550px;
+  box-shadow: 0 0 20px rgba(255, 0, 102, 0.76);
+}
+
+/* Input + Botón en una fila */
+.input-group {
+  display: flex;        
+  justify-content: center; 
+  align-items: center;   
+  gap: 10px;         
+  margin: 15px 0;
+}
+
+.input-group input[type="number"] {
+  flex: 1;            
+  max-width: 60%;      
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #ff007f;
+  border-radius: 8px;
+  outline: none;
+  text-align: left;
+}
+
+/* Botón principal y reinicio*/
+button {
+  background: #ff007f;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #e60073;
+}
+
+/* Botón dentro del input-group */
+.input-group button {
+  height: 100%;
+}
+
+/* Botón de reinicio */
+#restartBtn {
+  margin-top: 20px;
+  display: none; /* Oculto hasta que se termine el juego */
+}
+
+
+/* Botón deshabilitado */
+button:disabled {
+  background: #666;
+  cursor: not-allowed;
+}
+
+/* feedback */
+#feedback {
+  font-size: 1.1rem;
+  margin-top: 15px;
+}
+
+#attempts,
+#remaining {
+  font-size: 1rem;
+  margin-top: 10px;
+  color: #ccc;
+  white-space: pre-line; /* Permite saltos de línea con \n */
+}
+
+/* Temporizador */
+#timer {
+  font-size: 40px;
+  font-weight: bolder;
+  color: #ff1f8f;
+  text-shadow: 0 0 10px rgba(255, 0, 102, 0.685);
+  font-family: 'Orbitron', sans-serif;
+  margin-top: 15px;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .game-container {
+    padding: 15px;
+    width: 80%; /* Se adapta mejor en pantallas pequeñas */
+  }
+
+  .input-group {
+    flex-direction: column; /* Input arriba, botón abajo */
+  }
+
+  .input-group input[type="number"] {
+    width: 80%;  
+    max-width: 100%; 
+    margin-bottom: 5px; 
+  }
+
+  .input-group button {
+    width: 60%; 
+  }
+
+  .game-header img {
+    max-width: 90%; /* Se ajusta el título en pantallas chicas */
+    height: auto;
+  }
+}
+
